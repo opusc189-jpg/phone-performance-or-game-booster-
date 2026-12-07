@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">Pyron Boost</string>
+    <string name="launcher_label">PYRON Launcher</string>
+
+    <!-- Navigation -->
+    <string name="nav_booster">Booster</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_launcher">Launcher</string>
+
+    <!-- Booster Dashboard -->
+    <string name="booster_title">PYRON BOOST</string>
+    <string name="booster_subtitle">Performance &amp; Telemetry Core</string>
+    <string name="boost_now">BOOST NOW</string>
+    <string name="boosting">OPTIMIZING...</string>
+    <string name="boost_ready">SYSTEM READY</string>
+    <string name="boost_complete_title">Boost Complete</string>
+    <string name="telemetry_ram">Memory (RAM)</string>
+    <string name="telemetry_storage">Storage</string>
+    <string name="telemetry_battery">Battery &amp; Thermal</string>
+    <string name="boost_profiles">Boost Profile</string>
+    <string name="profile_balanced">Balanced</string>
+    <string name="profile_turbo">Turbo Gaming</string>
+    <string name="profile_battery">Ultra Battery</string>
+
+    <!-- Apps Shelf -->
+    <string name="apps_title">Boosted Apps</string>
+    <string name="apps_search_hint">Search installed apps...</string>
+    <string name="pinned_apps">Pinned for Boost</string>
+    <string name="all_installed_apps">Installed Apps</string>
+    <string name="boost_and_launch">Boost &amp; Launch</string>
+
+    <!-- Launcher Settings -->
+    <string name="launcher_settings_title">Launcher Settings</string>
+    <string name="launcher_settings_subtitle">Optional Home experience — always under your control</string>
+    <string name="launcher_status_label">Launcher Status</string>
+    <string name="status_on">ON</string>
+    <string name="status_off">OFF</string>
+    <string name="launcher_status_on_desc">PYRON Launcher is currently set as your default Home app.</string>
+    <string name="launcher_status_off_desc">Your existing default launcher is unchanged. All PYRON BOOST features work normally.</string>
+    <string name="btn_activate_launcher">Activate Launcher</string>
+    <string name="btn_deactivate_launcher">Deactivate Launcher</string>
+    <string name="btn_preview_launcher">Preview Launcher</string>
+    <string name="btn_customize_launcher">Customize Launcher</string>
+
+    <!-- Confirmation Dialogs -->
+    <string name="dialog_activate_title">Activate PYRON Launcher?</string>
+    <string name="dialog_activate_body">Changing your default launcher means pressing Home will open PYRON Launcher.\n\n1. Tap Open Home Selection below.\n2. Choose PYRON Launcher and tap Set as default.\n\nTo return later, open Pyron Boost from the Home screen and tap Deactivate Launcher.</string>
+    <string name="dialog_activate_confirm">Open Home Selection</string>
+    <string name="dialog_deactivate_title">Deactivate PYRON Launcher?</string>
+    <string name="dialog_deactivate_body">To switch back to your previous launcher, Android requires you to pick your preferred Home app in system settings:\n\n1. Tap Open Home Settings below.\n2. Select your previous launcher (e.g., Pixel Launcher or Quickstep) — tap Home app first if Android shows Default Apps.\n3. Return to Pyron Boost to confirm status is OFF.</string>
+    <string name="dialog_deactivate_confirm">Open Home Settings</string>
+    <string name="dialog_cancel">Cancel</string>
+
+    <!-- Customize & Preview -->
+    <string name="customize_title">Customize Launcher</string>
+    <string name="preview_banner">PREVIEW MODE — DEFAULT LAUNCHER UNCHANGED</string>
+    <string name="exit_preview">Exit Preview</string>
+    <string name="open_pyron_boost">Open PYRON BOOST</string>
+</resources>

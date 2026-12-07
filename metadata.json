@@ -1,0 +1,6 @@
+{
+  "name": "Pyron Boost",
+  "description": "Performance booster and optional customizable Android launcher with manual user-controlled activation and deactivation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
